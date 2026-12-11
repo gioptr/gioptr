@@ -138,6 +138,27 @@ Mein Anspruch: **erst die Daten prüfen und verstehen, dann klare Antworten lief
 
 ---
 
+## 🍊 Privates Projekt
+
+### 🤖 [Mandarinen-Bot – Öffnungszeiten per WhatsApp → Instagram-Story](https://github.com/gioptr/mandarinen-bot)
+
+> Wie kommen die täglichen Öffnungszeiten vom Familienstand automatisch auf Instagram, ohne dass jemand eine Story bauen muss?
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![WhatsApp](https://img.shields.io/badge/WhatsApp_API-25D366?style=flat-square&logo=whatsapp&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Instagram](https://img.shields.io/badge/Instagram_API-E4405F?style=flat-square&logo=instagram&logoColor=white) · **Familienprojekt**
+
+<details>
+<summary><b>👇 Features</b></summary>
 <br>
 
-<p align="center"><i>Alle Projekte sind während meiner Weiterbildung an der WBS Coding School entstanden.</i></p>
+- Bot fragt morgens per WhatsApp nach den Öffnungszeiten (Text oder Sprachnachricht, Deutsch/Italienisch)
+- Gemini erkennt die Uhrzeiten, danach kurze Freigabe per WhatsApp
+- Story wird automatisch aus einer Vorlage erzeugt und auf Instagram gepostet
+- Läuft serverlos auf Cloudflare (Worker, KV-Speicher, Cron) – 0 € Betriebskosten
+
+</details>
+
+---
+
+<br>
+
+<p align="center"><i>Die Kursprojekte sind während meiner Weiterbildung an der WBS Coding School entstanden.</i></p>
