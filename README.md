@@ -1,14 +1,19 @@
 <h1 align="center">Hi, ich bin Giovanni 👋</h1>
-<h3 align="center">Data Analyst in Weiterbildung · Python · SQL · BI-Dashboards</h3>
+<h3 align="center">Data Analyst mit BWL- & Controlling-Hintergrund · Python · SQL · BI-Dashboards</h3>
 
 <br>
 
 ## 🙋‍♂️ Über mich
 
-Seit 2026 mache ich an der **WBS Coding School** die Weiterbildung zur **IT-Fachkraft für Data Analytics & AI**.
-Dort baue ich praxisnahe Projekte: von der Datenbereinigung über SQL-Analysen bis zu Dashboards und kompletten Web-Apps.
+Ich komme aus der **BWL** und habe über **Buchhaltung und Controlling** zu den Daten gefunden.
+Im Controlling habe ich gemerkt: Die spannendste Arbeit beginnt da, wo Excel aufhört. Deshalb lerne ich jetzt, die Antworten selbst aus den Daten zu holen.
 
-Mein Anspruch: **erst die Daten prüfen und verstehen, dann klare Antworten liefern, die auch Nicht-Techniker verstehen.**
+- 🎓 **B.A. Betriebswirtschaft**, TH Aschaffenburg – Bachelorarbeit zur Digitalisierung im Rechnungswesen & Controlling in KMU
+- 📊 **Controlling & Buchhaltung** bei einem Energieversorger – Zahlen aufbereiten, Abweichungen erklären, Reports für Entscheider
+- 💻 **Seit 2026:** Weiterbildung zur IT-Fachkraft für **Data Analytics & AI** an der WBS Coding School
+- 🌍 Deutsch (Muttersprache) · Italienisch (C1) · Englisch (B2)
+
+**Was ich mitbringe:** Ich weiß, welche Fragen Controlling und Management stellen, und kann sie jetzt mit Python, SQL und Dashboards beantworten. Mein Anspruch: **erst die Daten prüfen und verstehen, dann klare Antworten liefern, die auch Nicht-Techniker verstehen.**
 
 <br>
 
@@ -43,6 +48,7 @@ Mein Anspruch: **erst die Daten prüfen und verstehen, dann klare Antworten lief
 **Tools**<br>
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&color=525252)
+![KNIME zertifiziert](https://img.shields.io/badge/KNIME_%28zertifiziert%29-FFD800?style=for-the-badge&logo=knime&logoColor=black)
 
 <br>
 
