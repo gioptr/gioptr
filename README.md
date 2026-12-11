@@ -29,7 +29,7 @@ Komplette Web-App für eine private Bibliothek: Bücher erfassen, verleihen, zur
 
 ### Statistik & Datenanalyse mit Python
 
-**[ENIAC A/B-Test: Welcher Button bringt mehr Klicks?](https://github.com/gioptr/Eniac-Button-A-B-Test)**
+**[ENIAC A/B-Test: Welcher Button bringt mehr Klicks?](https://github.com/gioptr/eniac-ab-test)**
 Statistischer Vergleich von vier Button-Varianten für einen E-Commerce-Shop (Chi-Quadrat-Test, Bonferroni-Korrektur, Business-Empfehlung). Teamprojekt.
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
 
@@ -43,6 +43,6 @@ Helfen Rabatte dem Wachstum oder schaden sie der Marge? Datenbereinigung von vie
 BigQuery-Datenmodell über ~149.000 Verkäufe, KPI-Views und ein dreiseitiges Looker-Studio-Dashboard. Teamprojekt mit Georgij und Tim.
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white) ![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=flat-square&logo=looker&logoColor=white)
 
-**[Eniac x Magist: Markteintritt in Brasilien](https://github.com/gioptr/Eniac-Magist-Analysis)**
+**[Eniac x Magist: Markteintritt in Brasilien](https://github.com/gioptr/eniac-magist-analysis)**
 Passt der Marktplatz Magist als Partner für einen Apple-Händler? SQL-Analyse über ~99.000 Bestellungen, Ergebnis als Präsentation. Teamprojekt (5 Personen).
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
