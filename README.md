@@ -8,7 +8,7 @@
 Ich komme aus der **BWL** und habe über **Buchhaltung und Controlling** zu den Daten gefunden.
 Im Controlling habe ich gemerkt: Die spannendste Arbeit beginnt da, wo Excel aufhört. Deshalb lerne ich jetzt, die Antworten selbst aus den Daten zu holen.
 
-- 🎓 **B.A. Betriebswirtschaft**, TH Aschaffenburg – Bachelorarbeit zur Digitalisierung im Rechnungswesen & Controlling in KMU
+- 🎓 **B.A. Betriebswirtschaft**, TH Aschaffenburg – Bachelorarbeit: *Bewertung der Einführung der E-Rechnung im Rechnungswesen* (Praxisbeispiel)
 - 📊 **Controlling & Buchhaltung** bei einem Energieversorger – Zahlen aufbereiten, Abweichungen erklären, Reports für Entscheider
 - 💻 **Seit 2026:** Weiterbildung zur IT-Fachkraft für **Data Analytics & AI** an der WBS Coding School
 - 🌍 Deutsch (Muttersprache) · Italienisch (C1) · Englisch (B2)
