@@ -78,6 +78,8 @@ Mein Anspruch: **erst die Daten prüfen und verstehen, dann klare Antworten lief
 
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square) ![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=flat-square&logo=looker&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square) · **Team (3)**
 
+👥 mit [Georgij Vinnichenko](https://github.com/georgijvinnichenko97) & [Tim Ernst](https://github.com/Tim-M-Ernst)
+
 <details>
 <summary><b>👇 Features</b></summary>
 <br>
@@ -96,6 +98,8 @@ Mein Anspruch: **erst die Daten prüfen und verstehen, dann klare Antworten lief
 > Helfen Rabatte dem Wachstum, oder verschenkt der Online-Händler damit Marge?
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square) · **Team, Analyse von mir**
+
+👥 mit [Tim Ernst](https://github.com/Tim-M-Ernst)
 
 <details>
 <summary><b>👇 Ergebnisse</b></summary>
@@ -117,6 +121,8 @@ Mein Anspruch: **erst die Daten prüfen und verstehen, dann klare Antworten lief
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white) ![Statistik](https://img.shields.io/badge/Hypothesentests-8E44AD?style=flat-square) · **Team (3)**
 
+👥 mit [Mehrnoosh Mohebi Damabi](https://github.com/Mehrnoosh-Mohebi-Damabi) & [Tim Ernst](https://github.com/Tim-M-Ernst)
+
 <details>
 <summary><b>👇 Features</b></summary>
 <br>
@@ -133,6 +139,8 @@ Mein Anspruch: **erst die Daten prüfen und verstehen, dann klare Antworten lief
 > Passt der brasilianische Marktplatz Magist als Partner für einen Apple-Händler?
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white) · **Team (5)**
+
+👥 mit [Georgij Vinnichenko](https://github.com/georgijvinnichenko97), [Mehrnoosh Mohebi Damabi](https://github.com/Mehrnoosh-Mohebi-Damabi), [Tim Ernst](https://github.com/Tim-M-Ernst) & Andreas Kunz
 
 <details>
 <summary><b>👇 Features</b></summary>
