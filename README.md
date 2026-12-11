@@ -1,6 +1,8 @@
 <h1 align="center">Hi, ich bin Giovanni 👋</h1>
 <h3 align="center">Data Analyst mit BWL- & Controlling-Hintergrund · Python · SQL · BI-Dashboards</h3>
 
+<p align="center"><a href="https://www.linkedin.com/in/giovanni-marco-petraroli-a50754265/"><img src="https://img.shields.io/badge/LinkedIn-Giovanni_Marco_Petraroli-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a></p>
+
 <br>
 
 ## 🙋‍♂️ Über mich
@@ -180,6 +182,12 @@ Im Controlling habe ich gemerkt: Die spannendste Arbeit beginnt da, wo Excel auf
 </details>
 
 ---
+
+<br>
+
+## 📫 Kontakt
+
+Offen für Jobs und Praktika im Bereich **Data Analytics, BI und Controlling**. Schreib mir gern auf [LinkedIn](https://www.linkedin.com/in/giovanni-marco-petraroli-a50754265/).
 
 <br>
 
